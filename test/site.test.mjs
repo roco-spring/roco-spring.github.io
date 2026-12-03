@@ -657,24 +657,22 @@ test("the homepage schedule is linked from the Schedule tab", async () => {
     assert.match(index, /<h2>Competition Schedule<\/h2>\s*<\/div>\s*<p class="competition-closed">The competition has now concluded, and submissions are now closed\. See you at the workshop :\)<\/p>/u);
     assert.doesNotMatch(index, /September 25, 2026 <span class="new-deadline-badge">NEW<\/span>/u);
     for (const item of [
-        "13:00–13:05",
+        "14:45–14:50",
         "Opening Remarks",
-        "13:05–13:45",
+        "14:50–15:30",
         "Invited Talk:",
-        "13:45–14:00",
-        "Questions and discussion with Matteo Poggi",
-        "14:00–14:20",
-        "Oral Presentation: Team RoCo-19",
-        "14:20–14:35",
-        "Oral Presentation: Team RoCo-23",
-        "14:35–15:00",
-        "Town Hall Discussion on Methods &amp; Closing Remarks",
-        "15:00–15:15",
-        "(technically until 17:00)",
-        "15 mins (technically 2 hours)",
-        "Poster Session",
+        "15:30–15:45",
+        "Questions and Discussion with Matteo Poggi",
+        "15:45–16:05",
+        "Oral Presentation: Team RoCo-19 (15 min talk + 5 min discussion)",
+        "16:05–16:20",
+        "Oral Presentation: Team RoCo-23 (10 min talk + 5 min discussion)",
+        "16:20–16:30",
+        "Closing Remarks",
+        "16:30–17:00",
+        "Extended Poster Session",
         "MR C4.2",
-        "13:00–17:00"
+        "14:45–17:00"
     ]) {
         assert.ok(index.includes(item), item);
     }
