@@ -27,7 +27,7 @@ test("live source waits for static fallback and stale refreshes cannot overwrite
         },
         fetch() { return staticResponse.promise; },
         Intl,
-        location: { href: "https://roco-spring.github.io/evaluation.html" },
+        location: new URL("https://roco-spring.github.io/evaluation.html"),
         URL,
         window: {},
     };

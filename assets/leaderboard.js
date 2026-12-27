@@ -27,6 +27,11 @@
                 title: "CAR-GR for RoCo-Spring: Clean-Anchored Adaptation with Error-Supervised Gated Residual Refinement",
                 href: "https://openreview.net/forum?id=gNwQB6jE0Z",
                 authors: "Zihang Shu, Xiangyu Guo, Changrui Li"
+            })]),
+            "RoCo-22": Object.freeze([Object.freeze({
+                title: "PairBridge: Selective Optical-Flow Adaptation with Benefit–Harm Supervision",
+                href: "https://openreview.net/forum?id=ShsYQK3k8d",
+                authors: "SHAO-KAI LIU, Yun-Tze Tsai, Chih-Chung Hsu"
             })])
         }),
         "stereo-matching": Object.freeze({
@@ -37,8 +42,8 @@
                 authors: "Eunsu Baek"
             })]),
             "RoCo-22": Object.freeze([Object.freeze({
-                title: "PairBridge: Selective Optical-Flow Adaptation with Benefit–Harm Supervision",
-                href: "https://openreview.net/forum?id=ShsYQK3k8d",
+                title: "CroCo-StableBridge: Risk-Aware Input Routing for a Frozen Stereo Matcher",
+                href: "https://openreview.net/forum?id=vbGUvUXidK",
                 authors: "SHAO-KAI LIU, Yun-Tze Tsai, Chih-Chung Hsu"
             })])
         }),

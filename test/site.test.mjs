@@ -711,11 +711,12 @@ test("accepted papers page lists orals first, then the remaining papers by submi
     assert.match(page, /https:\/\/neurips\.cc\/Conferences\/2026\/PosterInstructions/u);
     assert.match(page, /mailto:roco-spring-org@googlegroups\.com/u);
     assert.ok(page.indexOf('id="oral-presentations"') < page.indexOf('id="poster-presentations"'));
-    assert.match(page, /Submission 10<\/span>[\s\S]*Submission 17<\/span>[\s\S]*Submission 1<\/span>[\s\S]*Submission 7<\/span>[\s\S]*Submission 9<\/span>[\s\S]*Submission 13<\/span>[\s\S]*Submission 23<\/span>[\s\S]*Submission 24<\/span>/u);
+    assert.match(page, /Submission 10<\/span>[\s\S]*Submission 17<\/span>[\s\S]*Submission 1<\/span>[\s\S]*Submission 6<\/span>[\s\S]*Submission 7<\/span>[\s\S]*Submission 9<\/span>[\s\S]*Submission 13<\/span>[\s\S]*Submission 23<\/span>[\s\S]*Submission 24<\/span>/u);
     for (const forum of [
         "FMtSmCxOFk",
         "YG4vxor9aA",
         "zuRXHI62cn",
+        "vbGUvUXidK",
         "ShsYQK3k8d",
         "gNwQB6jE0Z",
         "2hM9uf3sw6",

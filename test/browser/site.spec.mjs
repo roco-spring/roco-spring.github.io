@@ -140,6 +140,12 @@ test("Leaderboard tabs render the frozen final standings", async ({ page }) => {
   await expect(participantRows.first().locator(".leaderboard-score")).toHaveText("0.1176");
   await expect(participantRows.first().locator(".leaderboard-method"))
     .toHaveAttribute("href", "https://spring-benchmark.org/522/");
+  const stableBridge = visiblePanel.locator('tr[data-team-id="RoCo-22"]');
+  await expect(stableBridge.locator(".leaderboard-method")).toHaveText("StableBridge");
+  await expect(stableBridge.locator(".leaderboard-paper"))
+    .toHaveText("CroCo-StableBridge: Risk-Aware Input Routing for a Frozen Stereo Matcher");
+  await expect(stableBridge.locator(".leaderboard-paper"))
+    .toHaveAttribute("href", "https://openreview.net/forum?id=vbGUvUXidK");
   await expect(baselineRows).toHaveCount(7);
   await expect(baselineRows.locator(".leaderboard-score"))
     .toHaveText(["0.6884", "0.9689", "1.0830", "1.1176", "1.1783", "1.2609", "1.2792"]);
