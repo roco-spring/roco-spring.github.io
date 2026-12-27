@@ -1040,10 +1040,12 @@ test("homepage portraits and funding logos stay compact at desktop and mobile si
 
     const portraits = page.locator(".keynote-photo");
     await expect(portraits).toHaveCount(1);
-    await expect(page.getByRole("link", { name: "Matteo Poggi", exact: true })).toHaveAttribute(
+    await expect(page.locator("#speaker").getByRole("link", { name: "Matteo Poggi", exact: true })).toHaveAttribute(
       "href",
       "https://scholar.google.com/citations?user=bve0VwgAAAAJ&hl=en"
     );
+    await expect(page.locator("#schedule").getByRole("link", { name: "Matteo Poggi", exact: true }))
+      .toHaveAttribute("href", "#speaker");
     for (const portrait of await portraits.all()) {
       const box = await portrait.boundingBox();
       expect(box).not.toBeNull();
